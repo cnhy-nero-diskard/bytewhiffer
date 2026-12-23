@@ -101,6 +101,8 @@ Think freely. When insights crystallize, you might offer:
 - "This feels solid enough to start a change. Want me to create a proposal?"
 - Or keep exploring - no pressure to formalize
 
+If the user asks you to capture the exploration as a new change, read the repository's `openspec/config.yaml` first and apply the `OpenSpec change naming` guidance in its `context` to choose the final ID before running `openspec new change "<name>"` (with `--store <id>` when applicable). If the project defines no naming convention, use a descriptive kebab-case ID.
+
 ### When a change exists
 
 If the user mentions a change or you detect one is relevant:
